@@ -14,12 +14,6 @@ window.PROJECTS = [
     ],
     "thumb": "assets/img/projects/wifi-teach-repeat-robot/photos/thumb/wifi-teach-repeat-robot-photos-01.jpg",
     "categories": {
-      "schematics": [
-        {
-          "full": "assets/img/projects/wifi-teach-repeat-robot/schematics/wifi-teach-repeat-robot-schematics-01.png",
-          "thumb": "assets/img/projects/wifi-teach-repeat-robot/schematics/thumb/wifi-teach-repeat-robot-schematics-01.jpg"
-        }
-      ],
       "photos": [
         {
           "full": "assets/img/projects/wifi-teach-repeat-robot/photos/wifi-teach-repeat-robot-photos-01.jpeg",
@@ -32,10 +26,6 @@ window.PROJECTS = [
         {
           "full": "assets/img/projects/wifi-teach-repeat-robot/photos/wifi-teach-repeat-robot-photos-03.jpg",
           "thumb": "assets/img/projects/wifi-teach-repeat-robot/photos/thumb/wifi-teach-repeat-robot-photos-03.jpg"
-        },
-        {
-          "full": "assets/img/projects/wifi-teach-repeat-robot/photos/wifi-teach-repeat-robot-photos-04.jpeg",
-          "thumb": "assets/img/projects/wifi-teach-repeat-robot/photos/thumb/wifi-teach-repeat-robot-photos-04.jpg"
         },
         {
           "full": "assets/img/projects/wifi-teach-repeat-robot/photos/wifi-teach-repeat-robot-photos-05.jpeg",
@@ -337,10 +327,6 @@ window.PROJECTS = [
     "thumb": "assets/img/projects/iot-prepaid-energy-meter/photos/thumb/iot-prepaid-energy-meter-photos-01.jpg",
     "categories": {
       "schematics": [
-        {
-          "full": "assets/img/projects/iot-prepaid-energy-meter/schematics/iot-prepaid-energy-meter-schematics-01.png",
-          "thumb": "assets/img/projects/iot-prepaid-energy-meter/schematics/thumb/iot-prepaid-energy-meter-schematics-01.jpg"
-        },
         {
           "full": "assets/img/projects/iot-prepaid-energy-meter/schematics/iot-prepaid-energy-meter-schematics-02.png",
           "thumb": "assets/img/projects/iot-prepaid-energy-meter/schematics/thumb/iot-prepaid-energy-meter-schematics-02.jpg"
